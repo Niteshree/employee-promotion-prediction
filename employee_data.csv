@@ -1,0 +1,7 @@
+﻿
+emp_id,dept,education,gender,trainings no,  age,prev.yr.rating,length_of_service,KPIs_met_more_than_80,awards_won,avg_training_score,is_promoted
+1,sales,Masters,  m,2,35,4,8,1,1,85,1
+2,HR,Bachelors,   f,1,28,3,5,0,0,60,0
+3,IT,Masters,  m,3,40,5,10,1,0,88,1
+4,Finance,Bachelors,  f,2,31,2,6,0,0,72,0
+5,IT,Masters,  m,1,29,3,4,1,0,79,0
